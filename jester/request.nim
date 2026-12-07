@@ -2,7 +2,7 @@ import uri, cgi, tables, logging, strutils, options
 
 import regex
 
-import jester/private/utils
+import private/utils
 
 # Maximum number of capture groups stored for regex routes; mirrors std/re's
 # limit, which this module previously pulled in (and with it, PCRE1).
